@@ -1,0 +1,38 @@
+---
+title: "EmuDeck Saves Not Syncing: Why the Emulator Starts Empty and How to Fix It"
+description: "Troubleshoot EmuDeck saves not syncing on Steam Deck Gaming Mode. Check save paths, verify migration, and restore your expected save slot without losing progress."
+seo_title: "EmuDeck Saves Not Syncing: Fix Empty Save Slot on Steam Deck"
+seo_description: "Troubleshoot EmuDeck saves not syncing on Steam Deck Gaming Mode. Check save paths, verify migration, and restore your expected save slot without losing progress."
+keywords:
+  - "emudeck saves not syncing"
+date: 2026-11-29T09:06:02+08:00
+publishDate: 2026-11-29T09:06:02+08:00
+draft: false
+categories:
+  - "Handheld Emulation"
+category_slug: "handheld-emulation"
+---
+
+You copied your save into EmuDeck's save folder, but the emulator still opens with an empty slot, so the migration never completes.
+
+## Confirm the emulator's actual save directory
+
+In Gaming Mode, open the emulator and load the game. Then check where it writes a new save: create a throwaway save, exit, and use the file manager or Desktop Mode to locate the newest file. Compare that path to the folder where your old save sits. If the paths differ, the emulator is reading a different directory than the one you populated, which explains why **emudeck saves not syncing** appears stuck.
+
+## Check the save file name and extension
+
+Your old save must match the exact filename and extension the emulator expects. A common mismatch is a missing region suffix or a different extension. Rename a copy to match the emulator's generated save, then relaunch. If the slot now populates, the original name was the blocker.
+
+## Verify with a controlled test
+
+Back up the old save first. Replace the emulator's save with your old file, launch the game, and load the slot. If it loads, migration is fixed. If it stays empty, the emulator is still pointed elsewhere; recheck the path from step one.
+
+## Rollback note
+
+If the test fails, restore the backup you made before renaming or replacing files. Do not delete the original save until the slot loads correctly.
+
+If the path and filename both check out but the slot remains empty,
+
+![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
+
+[Ask for help](/#consult) with your emulator name and both folder paths.
