@@ -25,14 +25,10 @@ Your old save must match the exact filename and extension the emulator expects. 
 
 ## Verify with a controlled test
 
-Back up the old save first. Replace the emulator's save with your old file, launch the game, and load the slot. If it loads, migration is fixed. If it stays empty, the emulator is still pointed elsewhere; recheck the path from step one.
+Back up both the old save and the current target save first. Do not overwrite the only copy of either. Replace the emulator's save with a copy of your old file, launch the game, and load the slot. Use the exact path and file format for that emulator (normal save versus save state can differ). If it loads, migration is fixed. If it stays empty, the emulator is still pointed elsewhere; recheck the path from step one.
 
 ## Rollback note
 
-If the test fails, restore the backup you made before renaming or replacing files. Do not delete the original save until the slot loads correctly.
+If the test fails, restore both backups: the old save and the current target save you preserved before the test. Do not delete the original save until the slot loads correctly.
 
-If the path and filename both check out but the slot remains empty,
-
-![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator name and both folder paths.
+If the path and filename both check out but the slot remains empty, include the emulator name and version, the save type (normal/state), both folder paths, and the exact filenames in your request. [Ask for help](/#consult) with your emulator name and both folder paths.
