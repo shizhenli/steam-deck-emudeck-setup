@@ -1,7 +1,7 @@
 ---
 title: "EmuDeck Saves Not Migrating: Fix the Empty Slot"
 description: "Troubleshoot EmuDeck saves that fail to migrate on Steam Deck by verifying folder paths, checking emulator save directories, and testing with a manual copy."
-seo_title: "EmuDeck Migrate Saves Not Working: Fix Empty Save Slot"
+seo_title: "EmuDeck Saves Not Migrating: Fix the Empty Slot"
 seo_description: "Troubleshoot EmuDeck saves that fail to migrate on Steam Deck by verifying folder paths, checking emulator save directories, and testing with a manual copy."
 keywords:
   - "emudeck migrate saves"

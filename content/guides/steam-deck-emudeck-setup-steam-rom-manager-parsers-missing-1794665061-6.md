@@ -1,7 +1,7 @@
 ---
 title: "Steam ROM Manager Parsers Missing: Why Parsed ROMs Don't Appear in Gaming Mode"
 description: "Parsed ROMs in Steam ROM Manager but no shortcuts in Gaming Mode? Diagnose missing parsers, verify shortcut generation, and restore your Steam Deck library."
-seo_title: "Steam ROM Manager Parsers Missing: Fix Gaming Mode Shortcuts"
+seo_title: "Steam ROM Manager Parsers Missing: Why Parsed ROMs Don't Appear in Gaming Mode"
 seo_description: "Parsed ROMs in Steam ROM Manager but no shortcuts in Gaming Mode? Diagnose missing parsers, verify shortcut generation, and restore your Steam Deck library."
 keywords:
   - "steam rom manager parsers missing"

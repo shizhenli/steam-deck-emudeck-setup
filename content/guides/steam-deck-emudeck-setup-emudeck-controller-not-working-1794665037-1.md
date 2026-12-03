@@ -1,7 +1,7 @@
 ---
 title: "EmuDeck Controller Not Working: Diagnose the Emulator Detection Step"
 description: "Steam Deck controls work in Steam but not inside the emulator? Follow these checks to diagnose and fix the emulator detection step in EmuDeck."
-seo_title: "EmuDeck Controller Not Working: Fix Emulator Detection on Steam Deck"
+seo_title: "EmuDeck Controller Not Working: Diagnose the Emulator Detection Step"
 seo_description: "Steam Deck controls work in Steam but not inside the emulator? Follow these checks to diagnose and fix the emulator detection step in EmuDeck."
 keywords:
   - "emudeck controller not working"

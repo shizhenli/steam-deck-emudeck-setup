@@ -1,7 +1,7 @@
 ---
 title: "Steam ROM Manager Parsers: Why Parsed Games Don't Appear in Gaming Mode"
 description: "Parsed ROMs in Steam ROM Manager but no shortcuts in Gaming Mode? Check parser output, save to Steam, and verify with a simple test."
-seo_title: "Steam ROM Manager Parsers: Fix Missing Gaming Mode Shortcuts"
+seo_title: "Steam ROM Manager Parsers: Why Parsed Games Don't Appear in Gaming Mode"
 seo_description: "Parsed ROMs in Steam ROM Manager but no shortcuts in Gaming Mode? Check parser output, save to Steam, and verify with a simple test."
 keywords:
   - "steam rom manager parsers"

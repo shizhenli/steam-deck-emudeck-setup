@@ -1,7 +1,7 @@
 ---
 title: "EmuDeck Game Opens Black Screen or Returns to Gaming Mode: Fix the Launch Path"
 description: "Fix EmuDeck games that open a black screen or return to Gaming Mode. Check launch paths, emulator assignment, and verify with a controlled test."
-seo_title: "EmuDeck Games Not Launching in Gaming Mode: Black Screen Fix"
+seo_title: "EmuDeck Game Opens Black Screen or Returns to Gaming Mode: Fix the Launch Path"
 seo_description: "Fix EmuDeck games that open a black screen or return to Gaming Mode. Check launch paths, emulator assignment, and verify with a controlled test."
 keywords:
   - "emudeck games not launching gaming mode"

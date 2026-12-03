@@ -1,7 +1,7 @@
 ---
 title: "Steam Deck SD Card Not Detected or Read-Only: A Controlled Diagnosis"
 description: "Step-by-step diagnosis for when your Steam Deck cannot see the SD card or mounts it read-only in Gaming Mode with EmuDeck. Includes checks, verification, and recovery."
-seo_title: "Steam Deck SD Card Not Detected or Read-Only: Fix in Gaming Mode"
+seo_title: "Steam Deck SD Card Not Detected or Read-Only: A Controlled Diagnosis"
 seo_description: "Step-by-step diagnosis for when your Steam Deck cannot see the SD card or mounts it read-only in Gaming Mode with EmuDeck. Includes checks, verification, and recovery."
 keywords:
   - "steam deck sd card not detected"

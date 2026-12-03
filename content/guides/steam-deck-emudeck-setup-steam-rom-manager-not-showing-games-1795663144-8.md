@@ -1,7 +1,7 @@
 ---
 title: "Steam ROM Manager Not Showing Games: When SRM Parses but Gaming Mode Stays Empty"
 description: "SRM parses your ROMs but no shortcuts appear in Gaming Mode? Follow this controlled diagnosis to fix steam rom manager not showing games on Steam Deck."
-seo_title: "Steam ROM Manager Not Showing Games: Fix Parsed ROMs Missing in Gaming Mode"
+seo_title: "Steam ROM Manager Not Showing Games: When SRM Parses but Gaming Mode Stays Empty"
 seo_description: "SRM parses your ROMs but no shortcuts appear in Gaming Mode? Follow this controlled diagnosis to fix steam rom manager not showing games on Steam Deck."
 keywords:
   - "steam rom manager not showing games"

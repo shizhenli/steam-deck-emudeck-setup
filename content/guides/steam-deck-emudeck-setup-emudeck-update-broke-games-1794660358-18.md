@@ -1,7 +1,7 @@
 ---
 title: "EmuDeck Update Broke Games: Diagnose a Shortcut That Black-Screens or Returns to Gaming Mode"
 description: "After an EmuDeck update, a game shortcut opens a black screen or returns to Gaming Mode. Follow these checks to isolate the broken launcher and restore launch."
-seo_title: "EmuDeck Update Broke Games: Fix Black Screen or Instant Return"
+seo_title: "EmuDeck Update Broke Games: Diagnose a Shortcut That Black-Screens or Returns to Gaming Mode"
 seo_description: "After an EmuDeck update, a game shortcut opens a black screen or returns to Gaming Mode. Follow these checks to isolate the broken launcher and restore launch."
 keywords:
   - "emudeck update broke games"

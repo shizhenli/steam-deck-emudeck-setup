@@ -1,7 +1,7 @@
 ---
 title: "Steam ROM Manager Parsers Missing: Why Gaming Mode Shows No Shortcuts"
 description: "Fix the issue where Steam ROM Manager parses ROMs but Gaming Mode shows no shortcuts. Step-by-step diagnosis for Steam Deck EmuDeck users."
-seo_title: "Steam ROM Manager Parsers Missing: Fix Gaming Mode Shortcuts"
+seo_title: "Steam ROM Manager Parsers Missing: Why Gaming Mode Shows No Shortcuts"
 seo_description: "Fix the issue where Steam ROM Manager parses ROMs but Gaming Mode shows no shortcuts. Step-by-step diagnosis for Steam Deck EmuDeck users."
 keywords:
   - "steam rom manager parsers missing"

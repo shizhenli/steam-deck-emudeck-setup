@@ -1,7 +1,7 @@
 ---
 title: "EmuDeck Controller Not Working: Isolate the Emulator Detection Step"
 description: "Troubleshoot EmuDeck controller not working in Gaming Mode: isolate whether Steam Input, the emulator, or the shortcut is blocking detection, then verify with a clean test."
-seo_title: "EmuDeck Controller Not Working: Fix Emulator Detection on Steam Deck"
+seo_title: "EmuDeck Controller Not Working: Isolate the Emulator Detection Step"
 seo_description: "Troubleshoot EmuDeck controller not working in Gaming Mode: isolate whether Steam Input, the emulator, or the shortcut is blocking detection, then verify with a clean test."
 keywords:
   - "emudeck controller not working"

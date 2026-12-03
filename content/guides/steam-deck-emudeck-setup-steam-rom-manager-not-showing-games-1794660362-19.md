@@ -1,7 +1,7 @@
 ---
 title: "Steam ROM Manager Not Showing Games in Gaming Mode: A Targeted Fix"
 description: "ROMs parsed in Steam ROM Manager but no shortcuts appear in Gaming Mode? Follow these checks to restore your Steam Deck shortcuts."
-seo_title: "Steam ROM Manager Not Showing Games: Fix Missing Gaming Mode Shortcuts"
+seo_title: "Steam ROM Manager Not Showing Games in Gaming Mode: A Targeted Fix"
 seo_description: "ROMs parsed in Steam ROM Manager but no shortcuts appear in Gaming Mode? Follow these checks to restore your Steam Deck shortcuts."
 keywords:
   - "steam rom manager not showing games"

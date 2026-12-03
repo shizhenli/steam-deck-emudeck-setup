@@ -1,7 +1,7 @@
 ---
 title: "Steam Deck Emulation Station Black Screen: Fix the Game Launch Step"
 description: "Troubleshoot a black screen or instant return when launching an EmuDeck game in Gaming Mode. Check parsers, emulator paths, and verify with a test launch."
-seo_title: "Steam Deck Emulation Station Black Screen: Fix Game Launch"
+seo_title: "Steam Deck Emulation Station Black Screen: Fix the Game Launch Step"
 seo_description: "Troubleshoot a black screen or instant return when launching an EmuDeck game in Gaming Mode. Check parsers, emulator paths, and verify with a test launch."
 keywords:
   - "steam deck emulation station black screen"

@@ -1,7 +1,7 @@
 ---
 title: "EmuDeck BIOS Missing: Diagnose the Missing BIOS or Firmware Error"
 description: "Stuck at the BIOS or firmware is missing step in EmuDeck on Steam Deck? Follow these checks to diagnose and restore the expected outcome."
-seo_title: "EmuDeck BIOS Missing: Fix the Missing BIOS or Firmware Error"
+seo_title: "EmuDeck BIOS Missing: Diagnose the Missing BIOS or Firmware Error"
 seo_description: "Stuck at the BIOS or firmware is missing step in EmuDeck on Steam Deck? Follow these checks to diagnose and restore the expected outcome."
 keywords:
   - "emudeck bios missing"

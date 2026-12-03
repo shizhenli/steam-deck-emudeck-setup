@@ -1,7 +1,7 @@
 ---
 title: "EmuDeck Migrate Saves: Fix the Empty Slot in Gaming Mode"
 description: "Troubleshoot EmuDeck save migration on Steam Deck when a save exists in the old location but the emulator starts with an empty slot. Step-by-step checks and verification."
-seo_title: "EmuDeck Migrate Saves Not Working: Fix Empty Save Slot"
+seo_title: "EmuDeck Migrate Saves: Fix the Empty Slot in Gaming Mode"
 seo_description: "Troubleshoot EmuDeck save migration on Steam Deck when a save exists in the old location but the emulator starts with an empty slot. Step-by-step checks and verification."
 keywords:
   - "emudeck migrate saves"

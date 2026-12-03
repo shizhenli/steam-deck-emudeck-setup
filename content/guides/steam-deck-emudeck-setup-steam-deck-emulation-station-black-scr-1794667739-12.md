@@ -1,7 +1,7 @@
 ---
 title: "Steam Deck Emulation Station Black Screen: Fix the Game That Won't Launch"
 description: "Troubleshoot a steam deck emulation station black screen when a game shortcut opens black or returns to Gaming Mode. Step-by-step checks for EmuDeck users."
-seo_title: "Steam Deck Emulation Station Black Screen: Fix Game Launch"
+seo_title: "Steam Deck Emulation Station Black Screen: Fix the Game That Won't Launch"
 seo_description: "Troubleshoot a steam deck emulation station black screen when a game shortcut opens black or returns to Gaming Mode. Step-by-step checks for EmuDeck users."
 keywords:
   - "steam deck emulation station black screen"

@@ -1,7 +1,7 @@
 ---
 title: "Steam Deck Game Mode Controller Layout: Fix Emulator Controller Not Detected"
 description: "Troubleshoot why your Steam Deck controls work in Gaming Mode but not inside an EmuDeck emulator. Check controller layout, verify input, and recover safely."
-seo_title: "Steam Deck Game Mode Controller Layout Not Detected in Emulator"
+seo_title: "Steam Deck Game Mode Controller Layout: Fix Emulator Controller Not Detected"
 seo_description: "Troubleshoot why your Steam Deck controls work in Gaming Mode but not inside an EmuDeck emulator. Check controller layout, verify input, and recover safely."
 keywords:
   - "steam deck game mode controller layout"

@@ -1,7 +1,7 @@
 ---
 title: "EmuDeck Controller Not Working: Diagnose Emulator Detection in Gaming Mode"
 description: "Troubleshoot EmuDeck controller not working in Gaming Mode: verify Steam Input, controller order, and emulator input settings to restore detection."
-seo_title: "EmuDeck Controller Not Working: Fix Emulator Detection on Steam Deck"
+seo_title: "EmuDeck Controller Not Working: Diagnose Emulator Detection in Gaming Mode"
 seo_description: "Troubleshoot EmuDeck controller not working in Gaming Mode: verify Steam Input, controller order, and emulator input settings to restore detection."
 keywords:
   - "emudeck controller not working"
