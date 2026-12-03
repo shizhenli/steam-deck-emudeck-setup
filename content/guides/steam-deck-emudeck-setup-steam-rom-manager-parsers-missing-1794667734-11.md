@@ -1,7 +1,7 @@
 ---
 title: "Steam ROM Manager Parsers Missing: Why SRM Sees Games but Gaming Mode Doesn't"
 description: "Troubleshoot why Steam ROM Manager parses your ROMs but no shortcuts show in Gaming Mode. Step-by-step checks for parsers, save, and Steam restart."
-seo_title: "Steam ROM Manager Parsers Missing: Fix Shortcuts Not Appearing in Gaming Mode"
+seo_title: "Steam ROM Manager Parsers Missing: Why SRM Sees Games but Gaming Mode Doesn't"
 seo_description: "Troubleshoot why Steam ROM Manager parses your ROMs but no shortcuts show in Gaming Mode. Step-by-step checks for parsers, save, and Steam restart."
 keywords:
   - "steam rom manager parsers missing"
