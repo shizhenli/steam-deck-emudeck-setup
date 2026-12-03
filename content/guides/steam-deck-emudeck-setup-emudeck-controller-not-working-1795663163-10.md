@@ -29,8 +29,6 @@ Launch a single known-good ROM and press a face button on the Deck. If the emula
 
 ## Rollback note
 
-If changing layouts makes things worse, revert the shortcut's controller layout to the default template and restart the Deck before further changes. For guided diagnosis,
+If changing layouts makes things worse, revert the shortcut's controller layout to the default template and restart the Deck before further changes. For guided diagnosis, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

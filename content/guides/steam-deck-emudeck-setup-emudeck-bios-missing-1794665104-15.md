@@ -29,8 +29,6 @@ Return to Gaming Mode and launch the same ROM. A correct setup passes the BIOS c
 
 ## Rollback note
 
-If you recently moved or renamed files in `bios`, restore the previous layout before making further changes, then retest one emulator at a time. For a guided diagnosis,
+If you recently moved or renamed files in `bios`, restore the previous layout before making further changes, then retest one emulator at a time. For a guided diagnosis, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

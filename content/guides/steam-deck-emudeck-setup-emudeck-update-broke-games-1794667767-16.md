@@ -31,8 +31,6 @@ Return to Gaming Mode and launch the shortcut again. A successful result is the 
 
 If the failure began immediately after the update, restore your previous EmuDeck configuration from the backup EmuDeck created before updating, then reapply only the emulator you need. Keep your ROMs and saves untouched during this step.
 
-When these checks do not isolate the cause,
+When these checks do not isolate the cause, [ask for help](/#consult) with your emulator name and the exact behavior. This pattern is common when an **emudeck update broke games**, so a controlled diagnosis beats reinstalling everything.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator name and the exact behavior. This pattern is common when an **emudeck update broke games**, so a controlled diagnosis beats reinstalling everything.

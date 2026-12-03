@@ -31,8 +31,6 @@ After formatting or reseating, copy a small ROM to the card from Desktop Mode, e
 
 If formatting fails or the card disappears again, stop and do not reformat repeatedly. Keep your original ROM backup intact, and if the card is readable on a PC, copy your EmuDeck saves and ROMs off before any further steps. A card that mounts read-only on two different devices is failing and should be replaced.
 
-If the **steam deck sd card not detected** state persists after these checks,
+If the **steam deck sd card not detected** state persists after these checks, [ask for help](/#consult) with your Storage screen details and whether a PC can read the card.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your Storage screen details and whether a PC can read the card.

@@ -33,8 +33,6 @@ After restarting Steam, open Gaming Mode and go to your library. Select the Non-
 
 ## Rollback and Recovery
 
-Before making changes, back up your `shortcuts.vdf` file. If you accidentally clear shortcuts, restore the backup and restart Steam. For persistent issues,
+Before making changes, back up your `shortcuts.vdf` file. If you accidentally clear shortcuts, restore the backup and restart Steam. For persistent issues, [ask for help](/#consult) to diagnose your specific configuration.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) to diagnose your specific configuration.

@@ -30,8 +30,6 @@ Launch one shortcut from the Non-Steam tab. If it starts the emulator with your 
 ## Rollback note
 If you accidentally saved duplicate or broken shortcuts, delete them from the Non-Steam tab in Gaming Mode before re-parsing. This prevents clutter and repeated failures.
 
-If these steps do not resolve your **steam rom manager not showing games** issue,
+If these steps do not resolve your **steam rom manager not showing games** issue, [ask for help](/#consult) with your shortcuts.vdf timestamp and SRM preview screenshot.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your shortcuts.vdf timestamp and SRM preview screenshot.

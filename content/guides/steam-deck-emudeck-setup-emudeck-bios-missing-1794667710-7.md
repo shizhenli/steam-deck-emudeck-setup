@@ -31,8 +31,6 @@ Launch one game from that system in Gaming Mode. If it passes the BIOS check and
 
 Before renaming or moving firmware, copy the original file to a backup folder on the SD card. If a rename breaks detection, restore the backup and return to the previous working name. Keep a note of the exact path that worked so a future update does not send you back to the **emudeck bios missing** screen.
 
-If the error persists after these checks,
+If the error persists after these checks, [ask for help](/#consult) with your emulator name and the exact file path.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator name and the exact file path.

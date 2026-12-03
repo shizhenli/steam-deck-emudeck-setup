@@ -35,8 +35,6 @@ Launch a known-good game and press a face button on the Deck. If the emulator's 
 
 If a layout change makes things worse, return to the previous template in Controller Settings and relaunch. Avoid stacking multiple layout edits before retesting.
 
-If the emulator still reports no controller after these checks,
+If the emulator still reports no controller after these checks, [ask for help](/#consult) with your layout name and emulator input screen.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your layout name and emulator input screen.

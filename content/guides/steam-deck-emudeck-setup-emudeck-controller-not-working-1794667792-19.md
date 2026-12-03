@@ -31,8 +31,6 @@ Launch a game that uses standard controls, like a 2D platformer. If the controll
 
 If you recently changed controller settings, revert them. In Steam Input, you can reset to default. If you updated EmuDeck, try reinstalling the emulator's configuration from EmuDeck's tools. This restores default mappings without losing saves.
 
-If these steps don't resolve your **emudeck controller not working** issue,
+If these steps don't resolve your **emudeck controller not working** issue, [ask for help](/#consult) with your findings for a targeted diagnosis.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your findings for a targeted diagnosis.

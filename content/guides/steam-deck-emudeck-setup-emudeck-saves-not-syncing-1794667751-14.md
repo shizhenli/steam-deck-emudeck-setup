@@ -31,8 +31,6 @@ Create a new in-game save, exit fully, and check whether a new file appears in t
 
 Keep a backup of the original save before renaming or copying. If the emulator overwrites the slot, restore your backup and repeat the path check. This is the most common cause of **emudeck saves not syncing** and is usually resolved by aligning the filename and folder.
 
-If the path still does not match after these checks,
+If the path still does not match after these checks, [ask for help](/#consult) with your folder listing and emulator settings.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your folder listing and emulator settings.

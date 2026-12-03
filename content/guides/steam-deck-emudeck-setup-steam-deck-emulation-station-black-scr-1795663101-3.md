@@ -31,8 +31,6 @@ Launch a different game from the same system. If that one works, the original RO
 
 Before editing shortcuts, note your current target path. If a change makes things worse, restore the original path and re-run Steam ROM Manager to regenerate shortcuts. Keep a backup of your EmulationStation config so you can revert parser changes.
 
-If these checks don't resolve it,
+If these checks don't resolve it, [ask for help](/#consult) with your Desktop Mode result and shortcut path.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your Desktop Mode result and shortcut path.

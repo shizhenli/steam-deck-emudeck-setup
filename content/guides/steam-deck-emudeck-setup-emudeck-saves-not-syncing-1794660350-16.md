@@ -31,8 +31,6 @@ Relaunch the game in Gaming Mode and check the load menu. If the save now appear
 
 Before renaming or moving anything, copy the original save to a separate backup folder. If the emulator fails to read it, restore that backup and stop editing until you confirm the correct path.
 
-If the slot remains empty after these checks,
+If the slot remains empty after these checks, [ask for help](/#consult) with your folder listing and the save filename.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your folder listing and the save filename.

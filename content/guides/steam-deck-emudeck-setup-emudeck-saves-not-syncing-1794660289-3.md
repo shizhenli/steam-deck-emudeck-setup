@@ -31,8 +31,6 @@ Copy the save file into the emulator's configured save directory, launch the gam
 
 Before changing anything, copy the original save to a safe folder outside Emulation. If the emulator creates a new empty save, restore your backup over it and recheck the path setting.
 
-If the slot remains empty after these checks,
+If the slot remains empty after these checks, [ask for help](/#consult) with your folder listing and emulator path.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your folder listing and emulator path.

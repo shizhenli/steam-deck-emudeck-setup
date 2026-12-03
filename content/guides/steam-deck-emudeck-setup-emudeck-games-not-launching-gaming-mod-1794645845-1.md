@@ -29,8 +29,6 @@ Return to Gaming Mode and launch the corrected shortcut. A successful result is 
 
 ## Rollback note
 
-Before editing further, back up the shortcut's original Target and Launch Options values so you can restore them if a change makes things worse. If the checks do not resolve it,
+Before editing further, back up the shortcut's original Target and Launch Options values so you can restore them if a change makes things worse. If the checks do not resolve it, [ask for help](/#consult) with your shortcut details and Desktop Mode result.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your shortcut details and Desktop Mode result.

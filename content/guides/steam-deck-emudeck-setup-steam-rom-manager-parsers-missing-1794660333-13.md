@@ -29,8 +29,6 @@ After saving, fully restart the Steam Deck (not just sleep). Launch Gaming Mode 
 
 ## Rollback note
 
-Before changing parsers, note your current SRM settings. If a re-add makes things worse, restore the previous parser entry and save once more. For persistent handoff failures,
+Before changing parsers, note your current SRM settings. If a re-add makes things worse, restore the previous parser entry and save once more. For persistent handoff failures, [ask for help](/#consult) with your SRM preview and save results.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your SRM preview and save results.

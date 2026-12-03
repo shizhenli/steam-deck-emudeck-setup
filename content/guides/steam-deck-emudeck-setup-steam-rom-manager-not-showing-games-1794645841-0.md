@@ -33,8 +33,6 @@ Add a single ROM manually via SRM: parse only that game, save, restart Steam, an
 
 ## Rollback and recovery
 
-Before further changes, back up shortcuts.vdf. If shortcuts become corrupted, delete the file and re-save from SRM. For persistent issues,
+Before further changes, back up shortcuts.vdf. If shortcuts become corrupted, delete the file and re-save from SRM. For persistent issues, [ask for help](/#consult) to diagnose your specific configuration.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) to diagnose your specific configuration.

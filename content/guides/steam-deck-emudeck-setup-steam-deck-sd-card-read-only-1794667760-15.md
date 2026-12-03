@@ -29,8 +29,6 @@ After reformatting or unlocking, return to Gaming Mode. Open EmuDeck and launch 
 
 ## Rollback and Recovery
 
-If the card remains read-only after reformatting, it may be failing. Test it in another device. Keep a backup of your EmuDeck ROMs and saves on internal storage or a PC. For further diagnosis of this **steam deck sd card read only** issue,
+If the card remains read-only after reformatting, it may be failing. Test it in another device. Keep a backup of your EmuDeck ROMs and saves on internal storage or a PC. For further diagnosis of this **steam deck sd card read only** issue, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

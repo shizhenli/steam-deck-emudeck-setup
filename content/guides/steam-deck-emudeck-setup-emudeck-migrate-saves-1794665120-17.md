@@ -31,8 +31,6 @@ Copy one save file manually into the emulator's save folder, launch the game, an
 
 After correcting the path, run **emudeck migrate saves** again, then launch the game and confirm the save appears. If migration still fails, restore your original save from backup before making further changes, so you do not lose progress.
 
-If the empty slot persists after these checks,
+If the empty slot persists after these checks, [ask for help](/#consult) with your folder paths and filenames.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your folder paths and filenames.

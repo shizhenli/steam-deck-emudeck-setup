@@ -31,8 +31,6 @@ Launch a different game from the same system. If it works, the problem is isolat
 
 Before making changes, note your current Steam ROM Manager settings. If a regeneration makes things worse, you can revert by restoring the previous shortcut configuration or re-adding the game manually.
 
-If these steps do not resolve the black screen or instant return,
+If these steps do not resolve the black screen or instant return, [ask for help](/#consult) with your exact symptom and system so we can diagnose further.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your exact symptom and system so we can diagnose further.

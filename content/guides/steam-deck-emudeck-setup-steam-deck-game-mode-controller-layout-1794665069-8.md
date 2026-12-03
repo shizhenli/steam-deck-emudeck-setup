@@ -29,8 +29,6 @@ Launch a game in the emulator and press the A button. If the game responds, the 
 
 ## Rollback and Recovery
 
-If changing the layout causes other issues, revert to the previous layout in Controller Settings. You can also reset Steam Input to default for that shortcut. For persistent detection problems,
+If changing the layout causes other issues, revert to the previous layout in Controller Settings. You can also reset Steam Input to default for that shortcut. For persistent detection problems, [ask for help](/#consult) with your emulator and layout details.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator and layout details.

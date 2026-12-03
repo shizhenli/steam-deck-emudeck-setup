@@ -35,8 +35,6 @@ Launch a game and open the emulator's input or controller menu. Press a face but
 
 If reordering breaks other emulators, return to EmuDeck's controller step and select the previous layout, then retest one emulator at a time. This is the most common cause of **emudeck controller not working** after an update.
 
-If detection still fails after these checks,
+If detection still fails after these checks, [ask for help](/#consult) with your emulator name and the exact step where input stops.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator name and the exact step where input stops.

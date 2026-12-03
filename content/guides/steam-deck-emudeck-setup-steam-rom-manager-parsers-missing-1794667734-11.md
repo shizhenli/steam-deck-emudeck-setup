@@ -29,8 +29,6 @@ After saving, fully restart the Steam Deck (not just sleep). Boot into Gaming Mo
 
 ## Rollback and recovery
 
-Before changing parsers, export your SRM configuration (Settings > Export). If shortcuts multiply or break, use Remove All Shortcuts and re-import your saved config. For persistent parser issues,
+Before changing parsers, export your SRM configuration (Settings > Export). If shortcuts multiply or break, use Remove All Shortcuts and re-import your saved config. For persistent parser issues, [ask for help](/#consult) with your SRM logs.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your SRM logs.

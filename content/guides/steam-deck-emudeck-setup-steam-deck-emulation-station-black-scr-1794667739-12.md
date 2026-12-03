@@ -31,8 +31,6 @@ Return to Gaming Mode and launch the shortcut again. If the emulator window appe
 
 Before regenerating shortcuts, note your current EmuDeck settings. If a change makes things worse, restore the previous emulator configuration and re-run Steam ROM Manager to rebuild the shortcut. Keep a backup of your ROM and BIOS folders so you can compare filenames after any update.
 
-If these checks do not resolve it,
+If these checks do not resolve it, [ask for help](/#consult) with your emulator name and the exact symptom.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator name and the exact symptom.

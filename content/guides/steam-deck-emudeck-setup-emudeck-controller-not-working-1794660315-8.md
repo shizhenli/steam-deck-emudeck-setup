@@ -27,8 +27,6 @@ Open a game in the emulator and press the D-pad or A button. If the game respond
 ## Rollback and Recovery
 If you changed Steam Input or controller order and want to revert, return to Controller Settings and disable Steam Input or restore the original order. No permanent changes are made unless you save them.
 
-If these steps don't resolve the detection issue,
+If these steps don't resolve the detection issue, [ask for help](/#consult) for a guided diagnosis.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) for a guided diagnosis.

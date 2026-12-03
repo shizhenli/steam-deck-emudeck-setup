@@ -27,8 +27,6 @@ Start a game and press the D-pad and face buttons. If the emulator menu responds
 ## Rollback and recovery
 Before changing more settings, revert the controller layout to the default template and restart the Deck. This clears a stuck layout without touching your ROMs or saves.
 
-If the emulator still misses input after these checks,
+If the emulator still misses input after these checks, [ask for help](/#consult) with your emulator name and what the input list shows.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator name and what the input list shows.

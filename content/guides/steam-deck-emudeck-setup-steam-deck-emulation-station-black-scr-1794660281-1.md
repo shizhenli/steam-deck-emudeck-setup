@@ -31,8 +31,6 @@ Launch a different game from the same system. If it works, the problem is isolat
 
 Before changing settings, note your current configuration. If a change makes things worse, revert the shortcut properties or re-run Steam ROM Manager with the previous parser selection. You can also remove and re-add the shortcut without affecting your saves.
 
-If these steps do not resolve the black screen,
+If these steps do not resolve the black screen, [ask for help](/#consult) with your shortcut properties and emulator logs.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your shortcut properties and emulator logs.

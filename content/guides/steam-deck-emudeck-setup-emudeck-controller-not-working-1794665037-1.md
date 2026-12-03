@@ -29,8 +29,6 @@ Launch a standalone emulator outside Gaming Mode via Desktop Mode. If the contro
 
 ## Rollback and Recovery
 
-If a recent Steam Input template or emulator update caused this, revert the controller layout to default and restart the Deck. Keep a note of the last working layout so you can restore it. For persistent cases,
+If a recent Steam Input template or emulator update caused this, revert the controller layout to default and restart the Deck. Keep a note of the last working layout so you can restore it. For persistent cases, [ask for help](/#consult) with your emulator name and the exact detection message. A controlled diagnosis like this keeps your **emudeck controller not working** issue from spreading to other systems.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator name and the exact detection message. A controlled diagnosis like this keeps your **emudeck controller not working** issue from spreading to other systems.

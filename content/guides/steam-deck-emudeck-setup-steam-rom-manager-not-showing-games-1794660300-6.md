@@ -33,8 +33,6 @@ Return to Gaming Mode and check the Non-Steam tab in your library. If shortcuts 
 
 ## Rollback Note
 
-If shortcuts appear duplicated or broken after regenerating, restore your shortcuts.vdf.bak file and re-save from SRM with only the parsers you need enabled. This **steam rom manager not showing games** issue is usually a save or Steam-lock problem, not a parser failure. If the shortcut file never updates,
+If shortcuts appear duplicated or broken after regenerating, restore your shortcuts.vdf.bak file and re-save from SRM with only the parsers you need enabled. This **steam rom manager not showing games** issue is usually a save or Steam-lock problem, not a parser failure. If the shortcut file never updates, [ask for help](/#consult) before deleting anything else.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) before deleting anything else.

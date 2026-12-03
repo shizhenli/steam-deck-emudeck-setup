@@ -35,8 +35,6 @@ Return to Gaming Mode, launch the rebuilt shortcut, and confirm the game reaches
 
 Before editing further, keep a copy of the working shortcut properties so you can restore them if a change makes things worse.
 
-If these checks do not resolve why **emudeck games not launching gaming mode**,
+If these checks do not resolve why **emudeck games not launching gaming mode**, [ask for help](/#consult) with your shortcut path and emulator result.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your shortcut path and emulator result.

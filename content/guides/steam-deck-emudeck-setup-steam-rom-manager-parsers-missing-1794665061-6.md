@@ -31,8 +31,6 @@ Disable all parsers except one system with a few ROMs. Run Preview, check all bo
 
 Before changing parser settings, note your current configuration. If shortcuts still don't appear, use SRM's Remove All Shortcuts option, then re-add only the tested parser. This clears stale entries without touching your ROMs.
 
-If the issue persists after these checks,
+If the issue persists after these checks, [ask for help](/#consult) with your SRM preview and save results.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your SRM preview and save results.

@@ -35,8 +35,6 @@ Return to Gaming Mode and launch the same shortcut. Success means the emulator o
 
 If the shortcut still fails after these checks, restore the previous EmuDeck configuration from its backup, or re-run the EmuDeck installer to repair components without deleting ROMs or saves. Keep a copy of your saves before any reinstall.
 
-If you want a second pair of eyes on the logs,
+If you want a second pair of eyes on the logs, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

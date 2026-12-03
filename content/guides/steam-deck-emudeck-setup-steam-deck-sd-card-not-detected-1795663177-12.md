@@ -30,8 +30,6 @@ Create a test folder on the card in Desktop Mode. If it succeeds, return to Gami
 ## Rollback and recovery
 If you recently formatted the card or changed partitions, reformat it in Gaming Mode (Settings > Storage > Format) only after backing up ROMs and saves. This erases data. If the card remains read-only after reformatting, replace it.
 
-If these steps don't resolve your **steam deck sd card not detected** issue,
+If these steps don't resolve your **steam deck sd card not detected** issue, [ask for help](/#consult) before trying further repairs.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) before trying further repairs.

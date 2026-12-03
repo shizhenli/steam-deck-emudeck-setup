@@ -29,8 +29,6 @@ Copy a small file to the card, eject safely, reinsert, and confirm the file pers
 
 ## Recovery note
 
-If a repair makes things worse, back up what you can first. Reformatting erases data, so restore ROMs from your own backup afterward. For a second opinion on this **steam deck sd card not detected** issue,
+If a repair makes things worse, back up what you can first. Reformatting erases data, so restore ROMs from your own backup afterward. For a second opinion on this **steam deck sd card not detected** issue, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

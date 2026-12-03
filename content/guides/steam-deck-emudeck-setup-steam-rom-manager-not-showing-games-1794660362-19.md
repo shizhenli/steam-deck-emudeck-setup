@@ -29,8 +29,6 @@ Create a single test shortcut: in SRM, parse just one ROM, save, and restart Ste
 
 ## Rollback and Recovery
 
-Before further changes, back up your SRM configuration (Settings > Export). If shortcuts appear but launch incorrectly, remove them via SRM's Remove All Shortcuts and re-add. For persistent issues,
+Before further changes, back up your SRM configuration (Settings > Export). If shortcuts appear but launch incorrectly, remove them via SRM's Remove All Shortcuts and re-add. For persistent issues, [ask for help](/#consult) with your SRM logs and userdata path.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your SRM logs and userdata path.

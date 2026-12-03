@@ -27,8 +27,6 @@ In Desktop Mode, launch one shortcut directly from Steam. If it starts, the shor
 ## Rollback note
 Before changing parser settings, note your current ROM paths. If a parser edit makes things worse, disable that parser, save, and re-enable it to restore the previous state.
 
-If shortcuts still don't appear after these checks,
+If shortcuts still don't appear after these checks, [ask for help](/#consult) with your parser list and Preview results.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your parser list and Preview results.

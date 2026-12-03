@@ -27,8 +27,6 @@ Create a fresh shortcut for a small, verified ROM from the same system. Launch i
 ## Rollback and recovery
 Before changing more settings, use EmuDeck's reset option for that emulator to restore default configs. If you recently updated, roll back the emulator to the previous version through the manage emulators menu. Keep a backup of your ROMs folder so a reset never touches your files.
 
-If the **steam deck emulation station black screen** persists after these checks,
+If the **steam deck emulation station black screen** persists after these checks, [ask for help](/#consult) with your emulator name and the exact shortcut command.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator name and the exact shortcut command.

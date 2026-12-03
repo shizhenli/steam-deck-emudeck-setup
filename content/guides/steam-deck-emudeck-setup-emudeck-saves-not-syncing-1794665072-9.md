@@ -29,8 +29,6 @@ Create a throwaway in-game save in the emulator, close it, and locate that new f
 
 ## Rollback note
 
-Before moving anything, copy the original save to a separate backup folder. If the emulator still shows an empty slot, restore the backup and stop moving files until the path is confirmed. For a guided diagnosis,
+Before moving anything, copy the original save to a separate backup folder. If the emulator still shows an empty slot, restore the backup and stop moving files until the path is confirmed. For a guided diagnosis, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

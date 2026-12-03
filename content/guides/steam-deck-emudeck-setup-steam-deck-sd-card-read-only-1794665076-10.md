@@ -33,8 +33,6 @@ In Desktop Mode, create a test file on the card with `touch /run/media/mmcblk0p1
 
 ## Rollback note
 
-If repairs fail or the card turns read-only again, copy your ROMs off, reformat the card in Gaming Mode, and restore the files. For a controlled diagnosis of your **steam deck sd card read only** state,
+If repairs fail or the card turns read-only again, copy your ROMs off, reformat the card in Gaming Mode, and restore the files. For a controlled diagnosis of your **steam deck sd card read only** state, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

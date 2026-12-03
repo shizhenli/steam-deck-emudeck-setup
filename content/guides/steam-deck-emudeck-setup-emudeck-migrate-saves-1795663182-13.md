@@ -29,8 +29,6 @@ Back up the live save folder first. Delete the throwaway save, place the origina
 
 ## Rollback and recovery
 
-If the test fails, restore the backed-up live folder so you return to a known state, then recheck the filename and path before retrying. When the path is confirmed but the slot stays empty,
+If the test fails, restore the backed-up live folder so you return to a known state, then recheck the filename and path before retrying. When the path is confirmed but the slot stays empty, [ask for help](/#consult) with the filenames and both folder paths.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with the filenames and both folder paths.

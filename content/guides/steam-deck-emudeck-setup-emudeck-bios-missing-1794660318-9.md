@@ -31,8 +31,6 @@ Return to Gaming Mode and start one game that previously failed. A successful te
 
 If you moved or renamed files during diagnosis, restore the original folder structure before retrying. Keep a backup copy of the BIOS folder so you can revert changes quickly.
 
-If the checks above do not resolve it,
+If the checks above do not resolve it, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

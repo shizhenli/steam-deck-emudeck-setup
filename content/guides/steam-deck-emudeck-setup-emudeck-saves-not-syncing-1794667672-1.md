@@ -29,8 +29,6 @@ Move the save into the path the emulator reported, launch the same game, and loa
 
 ## Rollback note
 
-Before renaming or moving anything, copy the original save to a backup folder on the SD card. If the emulator creates a new empty save, restore your backup over it rather than deleting the new file. If the path remains unclear,
+Before renaming or moving anything, copy the original save to a backup folder on the SD card. If the emulator creates a new empty save, restore your backup over it rather than deleting the new file. If the path remains unclear, [ask for help](/#consult) with the exact folder listing and emulator name.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with the exact folder listing and emulator name.

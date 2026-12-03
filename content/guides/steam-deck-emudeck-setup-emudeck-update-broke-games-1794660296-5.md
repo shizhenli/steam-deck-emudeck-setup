@@ -33,8 +33,6 @@ Return to Gaming Mode and launch the shortcut again. A successful result is the 
 
 ## Rollback and recovery
 
-If the shortcut worked before the update, restore the previous EmuDeck configuration or reinstall the emulator that stopped launching, then re-run Steam ROM Manager. Keep a note of the working emulator per system so you can compare after future updates. If the failure persists,
+If the shortcut worked before the update, restore the previous EmuDeck configuration or reinstall the emulator that stopped launching, then re-run Steam ROM Manager. Keep a note of the working emulator per system so you can compare after future updates. If the failure persists, [ask for help](/#consult) with your Desktop Mode result and shortcut target details.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your Desktop Mode result and shortcut target details.

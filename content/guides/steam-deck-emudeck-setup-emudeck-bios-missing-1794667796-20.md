@@ -29,8 +29,6 @@ Launch one known-good game for that single emulator. If it passes the BIOS step 
 
 ## Rollback and recovery
 
-Before changing anything further, copy your current BIOS folder to a backup location. If a rename or move makes things worse, restore that copy and retest one emulator at a time. If the diagnosis still does not resolve,
+Before changing anything further, copy your current BIOS folder to a backup location. If a rename or move makes things worse, restore that copy and retest one emulator at a time. If the diagnosis still does not resolve, [ask for help](/#consult) with the emulator name and the exact message.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with the emulator name and the exact message.

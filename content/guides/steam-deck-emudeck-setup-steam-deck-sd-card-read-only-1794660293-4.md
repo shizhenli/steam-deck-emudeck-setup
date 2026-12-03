@@ -33,8 +33,6 @@ After repair or reformat, reinsert the card and boot into Gaming Mode. Navigate 
 
 ## Rollback and Recovery
 
-If reformatting was necessary, restore your ROMs and EmuDeck saves from backup. For persistent **steam deck sd card read only** errors, consider replacing the card. If steps don't resolve it,
+If reformatting was necessary, restore your ROMs and EmuDeck saves from backup. For persistent **steam deck sd card read only** errors, consider replacing the card. If steps don't resolve it, [ask for help](/#consult) for a controlled diagnosis.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) for a controlled diagnosis.

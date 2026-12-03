@@ -27,8 +27,6 @@ Launch one known-good game for that emulator. A successful boot past the BIOS ch
 ## Rollback and recovery
 Before moving or renaming more files, copy your current `bios` folder to a backup location. If a change makes things worse, restore that backup and return the emulator path to its previous setting. Do not delete original firmware files.
 
-If the check still fails after matching the path and filename,
+If the check still fails after matching the path and filename, [ask for help](/#consult) with the emulator name and the exact message.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with the emulator name and the exact message.

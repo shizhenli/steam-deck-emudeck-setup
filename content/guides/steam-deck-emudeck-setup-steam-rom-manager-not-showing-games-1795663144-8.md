@@ -30,8 +30,6 @@ Launch one shortcut. If it opens the emulator with the correct ROM, the fix is c
 ## Rollback note
 If you edited `shortcuts.vdf` manually, restore the backup you made before testing. If you did not make one, remove the broken shortcuts in SRM and re-save from a clean parser state.
 
-If these checks do not restore your shortcuts,
+If these checks do not restore your shortcuts, [ask for help](/#consult) with your SRM save log and the modified time of `shortcuts.vdf`.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your SRM save log and the modified time of `shortcuts.vdf`.

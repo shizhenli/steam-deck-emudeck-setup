@@ -6,6 +6,7 @@ seo_description: "Troubleshoot EmuDeck saves not syncing on Steam Deck Gaming Mo
 keywords:
   - "emudeck saves not syncing"
 date: 2026-11-29T09:06:02+08:00
+lastmod: 2026-11-29T21:23:45+08:00
 publishDate: 2026-11-29T09:06:02+08:00
 draft: false
 categories:

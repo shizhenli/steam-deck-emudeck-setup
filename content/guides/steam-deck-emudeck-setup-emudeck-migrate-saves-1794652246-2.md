@@ -31,8 +31,6 @@ Copy one save file manually into the emulator's active save folder, launch the g
 
 Before changing paths, back up the save folder to your SD card or a PC. If a manual copy causes conflicts, restore the backup and retry the **emudeck migrate saves** step after correcting the emulator path.
 
-If the path still will not resolve,
+If the path still will not resolve, [ask for help](/#consult) with your folder listing and emulator settings.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your folder listing and emulator settings.

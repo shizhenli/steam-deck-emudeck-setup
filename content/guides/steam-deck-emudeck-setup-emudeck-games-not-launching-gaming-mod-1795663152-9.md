@@ -35,8 +35,6 @@ After fixing the target or BIOS, launch the game again in Gaming Mode. A success
 
 If a recent EmuDeck update caused the failure, use the EmuDeck reset or reinstall option to restore the previous configuration. Back up saves before rolling back.
 
-If these checks do not resolve **emudeck games not launching gaming mode**,
+If these checks do not resolve **emudeck games not launching gaming mode**, [ask for help](/#consult) with your logs and emulator details.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your logs and emulator details.

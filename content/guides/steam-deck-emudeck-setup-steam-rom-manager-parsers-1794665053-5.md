@@ -29,8 +29,6 @@ Add one ROM manually via SRM's parser, save, and reboot. If that single shortcut
 
 ## Rollback note
 
-If changes make things worse, restore your previous shortcuts.vdf from a backup or use SRM's Remove All Shortcuts, then re-add. For personalized diagnosis,
+If changes make things worse, restore your previous shortcuts.vdf from a backup or use SRM's Remove All Shortcuts, then re-add. For personalized diagnosis, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

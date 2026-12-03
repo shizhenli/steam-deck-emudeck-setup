@@ -29,10 +29,8 @@ After reformatting or repairing, create a test folder on the card and copy a sma
 
 ## Rollback and Recovery
 
-If reformatting fails or data loss occurs, restore from your backup. Keep a copy of ROMs and saves on your PC. If the card remains read-only after these steps, it may be physically worn out. For personalized diagnosis,
+If reformatting fails or data loss occurs, restore from your backup. Keep a copy of ROMs and saves on your PC. If the card remains read-only after these steps, it may be physically worn out. For personalized diagnosis, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).
 
 Remember to safely eject the card before removing it to prevent future read-only states.

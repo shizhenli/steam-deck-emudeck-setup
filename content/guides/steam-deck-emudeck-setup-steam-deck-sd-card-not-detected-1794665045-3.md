@@ -24,8 +24,6 @@ If the card appears but is read-only, the filesystem may have been mounted with 
 ## Verification test
 Create a test folder on the SD card in Desktop Mode, then return to Gaming Mode and confirm it appears in Storage. Launch one EmuDeck game from the card. If the folder persists and the game loads, the mount is writable and stable. If the folder disappears or the game fails, the card is failing and should be replaced.
 
-If these steps don't resolve your **steam deck sd card not detected** issue,
+If these steps don't resolve your **steam deck sd card not detected** issue, [ask for help](/#consult) before reformatting again.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) before reformatting again.

@@ -31,8 +31,6 @@ Return to Gaming Mode, open your library, and filter by the emulator category or
 
 If a parser change makes things worse, remove the affected parser, re-add it with the default EmuDeck settings, and save. You can also delete generated shortcuts from Steam ROM Manager's remove option and regenerate them.
 
-If these checks do not restore your shortcuts,
+If these checks do not restore your shortcuts, [ask for help](/#consult) with your parser counts and save messages.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your parser counts and save messages.

@@ -31,8 +31,6 @@ Copy one save file manually into the emulator's active save directory, launch th
 
 Before changing anything, back up the original save folder to a separate location. If a migration attempt leaves duplicates or partial files, restore that backup and start the diagnosis again from the confirmed path.
 
-If the paths match and the file is valid but the slot stays empty,
+If the paths match and the file is valid but the slot stays empty, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

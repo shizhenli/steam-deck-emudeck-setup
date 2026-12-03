@@ -27,8 +27,6 @@ Launch a single ROM that previously worked. If the game starts, the fix is confi
 ## Rollback and recovery
 If you recently updated EmuDeck, use the EmuDeck updater to roll back to the previous version. Then re-run the BIOS Checker. This restores the prior folder structure without touching your ROMs or saves.
 
-If these steps don't resolve your **emudeck bios missing** error,
+If these steps don't resolve your **emudeck bios missing** error, [ask for help](/#consult) with your log details.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your log details.

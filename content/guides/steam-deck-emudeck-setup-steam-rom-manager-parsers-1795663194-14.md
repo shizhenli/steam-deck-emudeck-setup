@@ -29,8 +29,6 @@ Add one ROM manually through Steam's Add a Non-Steam Game option. If it appears 
 
 ## Rollback and recovery
 
-Before changing parser settings, note your current configuration. If shortcuts disappear entirely after a change, disable the edited parser, save, and re-enable it to restore the previous state. For guided diagnosis,
+Before changing parser settings, note your current configuration. If shortcuts disappear entirely after a change, disable the edited parser, save, and re-enable it to restore the previous state. For guided diagnosis, [ask for help](/#consult).
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult).

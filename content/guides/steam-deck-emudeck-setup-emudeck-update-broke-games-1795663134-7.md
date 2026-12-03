@@ -33,8 +33,6 @@ Launch one known-good game from Desktop Mode, then return to Gaming Mode and lau
 
 If the failure began immediately after the update and regenerating shortcuts does not help, restore your previous EmuDeck configuration backup before making further changes. Keep your ROMs and saves untouched during this step.
 
-If the shortcut still returns to Gaming Mode after these checks,
+If the shortcut still returns to Gaming Mode after these checks, [ask for help](/#consult) with your emulator name and the exact shortcut target so the launch command can be reviewed.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator name and the exact shortcut target so the launch command can be reviewed.

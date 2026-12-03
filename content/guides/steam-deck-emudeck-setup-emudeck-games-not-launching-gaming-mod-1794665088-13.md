@@ -30,8 +30,6 @@ Launch one known-good ROM from a different system. If it opens, the issue is iso
 ## Rollback note
 Before editing, copy your emulator config folder to a backup location. If changes make things worse, restore that folder and re-parse shortcuts.
 
-If these steps do not resolve your **emudeck games not launching gaming mode** issue,
+If these steps do not resolve your **emudeck games not launching gaming mode** issue, [ask for help](/#consult) with your shortcut target and emulator log.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your shortcut target and emulator log.

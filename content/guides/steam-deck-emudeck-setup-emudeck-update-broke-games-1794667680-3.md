@@ -35,8 +35,6 @@ Return to Gaming Mode and launch the shortcut. Success means the game reaches it
 
 If the breakage began immediately after the update, restore your previous EmuDeck configuration backup before making further changes. Keep your ROMs and saves untouched during rollback.
 
-When these checks do not isolate the cause,
+When these checks do not isolate the cause, [ask for help](/#consult) with your emulator name and the exact symptom. This is a common **emudeck update broke games** pattern, and a controlled diagnosis prevents unnecessary reinstallation.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with your emulator name and the exact symptom. This is a common **emudeck update broke games** pattern, and a controlled diagnosis prevents unnecessary reinstallation.

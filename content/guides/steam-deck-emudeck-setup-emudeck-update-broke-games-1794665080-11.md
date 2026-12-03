@@ -31,8 +31,6 @@ Launch one known-good game from a different system. If that also fails, the upda
 
 If the failure began immediately after the update, use EmuDeck's built-in update or repair option to reapply the previous configuration, or restore the emulator's prior flatpak version. Re-test the shortcut after rollback before making further changes.
 
-If these checks do not isolate the cause,
+If these checks do not isolate the cause, [ask for help](/#consult) with the shortcut target and emulator name.
 
 ![Steam ROM Manager parser preview on a Steam Deck](/images/service-detail-960.webp "Steam ROM Manager parser and shortcut check")
-
-[Ask for help](/#consult) with the shortcut target and emulator name.
